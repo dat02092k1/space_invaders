@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//drives/d/projects/**)",
+      "Read(//d//**)",
+      "Bash(node --check /d/projects/vibe_spec/src/config.js)",
+      "Bash(node --check /d/projects/vibe_spec/src/sprites.js)",
+      "Bash(node *)"
+    ]
+  }
+}
